@@ -33,7 +33,7 @@ Neutron yang menumbuk inti U-235 di reaktor nuklir jenis termal (seperti PWR dan
 Jika terjadi reaksi fisi, akan dihasilkan energi dan akan meningkatkan suhu bahan bakar. Tapi kalau suhu bahan bakar naik, justru banyaknya reaksi fisi akan berkurang. Ibaratnya orang naik mobil, kalau pedal gas ditekan, mobil akan semakin cepat. Tapi kemudian pedal rem akan otomatis bekerja, sehingga mobil kembali lambat.
 
 Nah, perbedaan-perbedaan tersebut membuat PLTN tidak akan meledak seperti bom atom. Lalu bagaimana dengan Chernobyl? Fukushima?
-Ledakan pada kedua kecelakaan tersebut bukan ledakan nuklir seperti pada bom atom. Pada kecelakaan Chernobyl memang terjadi lonjakan daya yang sangat cepat akibat reaksi fisi yang tidak terkendali, akan tetapi lonjakan daya tersebut menimbulkan ledakan uap (*steam explosion*) yang menghancurkan reaktor. Pada Fukushima, ledakan yang terjadi adalah ledakan hidrogen (*hydrogen explosion*) yang berasal dari reaksi antara uap air dengan kelongsong bahan bakar yang terbuat dari paduan zirkonium. Apa lagi itu? Stay tuned ....
+Ledakan pada kedua kecelakaan tersebut bukan ledakan nuklir seperti pada bom atom. Pada kecelakaan Chernobyl memang terjadi lonjakan daya yang sangat cepat akibat reaksi fisi yang tidak terkendali, akan tetapi lonjakan daya tersebut menimbulkan ledakan uap (*steam explosion*) yang menghancurkan reaktor. Pada Fukushima, ledakan yang terjadi adalah ledakan hidrogen (*hydrogen explosion*) yang berasal dari reaksi antara uap air dengan kelongsong bahan bakar yang terbuat dari paduan zirkonium. Apa lagi itu? Silakan baca lanjutannya di [Chernobyl dan Fukushima: apa yang sebenarnya meledak?](/posts/chernobyl-dan-fukushima-apa-yang-meledak/)
 
 ---
 

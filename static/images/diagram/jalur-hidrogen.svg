@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" font-family="'Open Sans','Segoe UI',Arial,sans-serif" role="img"><title>Jalur hidrogen di gedung reaktor BWR</title>
+<defs><marker id="p" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#b5402c"/></marker></defs>
+<rect width="800" height="560" fill="#fff"/>
+<rect x="60" y="40" width="400" height="480" fill="#f4f1e6" stroke="#14284f" stroke-width="3"/>
+<rect x="62" y="42" width="396" height="116" fill="#f6d9d2"/>
+<path d="M60 160 H460" stroke="#14284f" stroke-width="3"/>
+<path d="M225 185 H295 V270 Q375 310 375 375 Q375 470 260 470 Q145 470 145 375 Q145 310 225 270 Z" fill="#dfe6ee" stroke="#14284f" stroke-width="4"/>
+<rect x="222" y="235" width="76" height="195" rx="36" fill="#cfe3f3" stroke="#2f6fb0" stroke-width="3"/>
+<g fill="#b8901c" stroke="#14284f"><rect x="238" y="325" width="9" height="65"/><rect x="251" y="325" width="9" height="65"/><rect x="264" y="325" width="9" height="65"/><rect x="277" y="325" width="9" height="65"/></g>
+<g fill="none" stroke="#b5402c" stroke-width="4"><path d="M260 316 V262" marker-end="url(#p)"/><path d="M302 300 H338" marker-end="url(#p)"/><path d="M318 262 Q350 225 350 128" marker-end="url(#p)"/></g>
+<text x="260" y="82" font-size="17" font-weight="600" fill="#b5402c" text-anchor="middle">hidrogen + udara: ledakan</text>
+<text x="260" y="106" font-size="14" fill="#14284f" text-anchor="middle">bagian atas gedung reaktor</text>
+<g font-size="15" fill="#14284f"><g stroke="#8a93a6" stroke-width="1.5"><path d="M286 358 H490"/><path d="M374 390 L490 420"/><path d="M460 490 H490"/><path d="M345 200 L490 240"/></g>
+<text x="498" y="353" font-weight="600">1. Teras kekurangan air</text><text x="498" y="373" font-size="14">Kelongsong zirkonium bereaksi dengan</text><text x="498" y="391" font-size="14">uap air dan menghasilkan hidrogen.</text>
+<text x="498" y="425" font-weight="600">2. Pengungkung berisi nitrogen</text><text x="498" y="445" font-size="14">Hampir tidak ada oksigen, sehingga</text><text x="498" y="463" font-size="14">hidrogen tidak terbakar di sini.</text>
+<text x="498" y="495" font-weight="600">Gedung reaktor</text>
+<text x="498" y="236" font-weight="600">3. Hidrogen lolos</text><text x="498" y="256" font-size="14">Gas keluar dari pengungkung dan</text><text x="498" y="274" font-size="14">berkumpul di bagian atas gedung.</text></g>
+</svg>
