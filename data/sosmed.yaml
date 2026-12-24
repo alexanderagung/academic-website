@@ -1,6 +1,7 @@
 # Nama ikon mengikuti layouts/_partials/ikon.html
-- {name: Google Scholar, ikon: scholar, akun: Alexander Agung, url: "https://scholar.google.co.id/citations?user=_UxdIPIAAAAJ"}
-- {name: ORCID, ikon: orcid, akun: 0000-0002-5223-4410, url: "https://orcid.org/0000-0002-5223-4410"}
+# kaki: false = hanya tampil di halaman Kontak, karena sudah ada di daftar Profil akademik di kaki halaman
+- {name: Google Scholar, ikon: scholar, kaki: false, akun: Alexander Agung, url: "https://scholar.google.co.id/citations?user=_UxdIPIAAAAJ"}
+- {name: ORCID, ikon: orcid, kaki: false, akun: 0000-0002-5223-4410, url: "https://orcid.org/0000-0002-5223-4410"}
 - {name: LinkedIn, ikon: linkedin, akun: alexagung, url: "https://www.linkedin.com/in/alexagung/"}
 - {name: YouTube, ikon: youtube, akun: "@alexanderagung2302", url: "https://www.youtube.com/@alexanderagung2302"}
 - {name: Instagram, ikon: instagram, akun: "@alexander_agung_tn", url: "https://www.instagram.com/alexander_agung_tn/"}

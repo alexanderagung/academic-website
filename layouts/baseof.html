@@ -21,7 +21,7 @@
 {{ partial "header.html" . }}
 <main id="isi">{{ block "main" . }}{{ end }}</main>
 <footer class="foot"><div class="wrap cols">
-<div><p class="fname">Alexander Agung</p><p>{{ .Site.Params.footer }}</p><p class="ikon">{{ range hugo.Data.sosmed }}<a href="{{ .url }}" rel="me" aria-label="{{ .name }}" title="{{ .name }}">{{ partial "ikon.html" .ikon }}</a>{{ end }}</p></div>
+<div><p class="fname">Alexander Agung</p><p>{{ .Site.Params.footer }}</p><p class="ikon">{{ range hugo.Data.sosmed }}{{ if ne .kaki false }}<a href="{{ .url }}" rel="me" aria-label="{{ .name }}" title="{{ .name }}">{{ partial "ikon.html" .ikon }}</a>{{ end }}{{ end }}</p></div>
 <div><h2>{{ T "address" }}</h2><p>Jalan Grafika 2, Yogyakarta 55281<br><a href="mailto:a_agung@ugm.ac.id">a_agung@ugm.ac.id</a></p></div>
 <div><h2>{{ T "profiles" }}</h2><ul>{{ range hugo.Data.profil }}<li><a href="{{ .url }}">{{ .name }}</a></li>{{ end }}</ul></div>
 </div><div class="wrap copy">© {{ now.Year }} Alexander Agung</div></footer>
