@@ -1,0 +1,11 @@
+{{ $page := . }}
+{{ $alt := index .Translations 0 }}
+<header class="top"><div class="wrap bar">
+<a class="brand" href="{{ .Site.Home.RelPermalink }}">Alexander Agung</a>
+<button class="burger" aria-expanded="false" aria-controls="nav">{{ T "menu" }}</button>
+<nav id="nav" aria-label="{{ T "menu" }}">
+{{ range .Site.Menus.main }}<a href="{{ .URL }}"{{ if or ($page.IsMenuCurrent "main" .) ($page.HasMenuCurrent "main" .) }} aria-current="page"{{ end }}>{{ .Name }}</a>
+{{ end }}{{ with $alt }}<a class="lang" lang="{{ .Language.Locale }}" hreflang="{{ .Language.Locale }}" href="{{ .RelPermalink }}">{{ .Language.Label }}</a>
+{{ else }}{{ $other := cond (eq .Site.Language.Name "id") "en" "id" }}{{ $target := "/" }}{{ if eq .Section "posts" }}{{ $target = "/posts" }}{{ else if .Params.altPage }}{{ $target = .Params.altPage }}{{ end }}
+{{ range where hugo.Sites "Language.Name" $other }}{{ with .GetPage $target }}<a class="lang" lang="{{ .Language.Locale }}" href="{{ .RelPermalink }}">{{ .Language.Label }}</a>{{ end }}{{ end }}{{ end }}
+</nav></div></header>

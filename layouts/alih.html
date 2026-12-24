@@ -1,0 +1,1 @@
+{{ $u := strings.TrimPrefix "/" .Params.tujuan | absURL }}<!doctype html><html lang="id"><head><meta charset="utf-8"><title>{{ $u }}</title><link rel="canonical" href="{{ $u }}"><meta http-equiv="refresh" content="0; url={{ $u }}"></head><body><a href="{{ $u }}">{{ $u }}</a></body></html>

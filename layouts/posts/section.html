@@ -1,0 +1,9 @@
+{{ define "main" }}
+<div class="head"><div class="wrap"><h1>{{ .Title }}</h1></div></div>
+<div class="wrap prose">{{ .Content }}
+{{ $posts := slice }}{{ range where hugo.Sites "Language.Name" "id" }}{{ $posts = (.GetPage "/posts").RegularPages }}{{ end }}
+{{ range slice "dasar" "reak" "rad" "hist" "umum" }}{{ $g := . }}
+<h2>{{ T . }}</h2><ul class="posts">
+{{ range (where $posts "Params.group" $g).ByDate }}<li lang="id"><a href="{{ .RelPermalink }}">{{ .Title }}</a> <span class="meta">{{ or .Params.shownDate (.Date.Format "2006") }}</span><br>{{ .Description }}</li>
+{{ end }}</ul>{{ end }}</div>
+{{ end }}

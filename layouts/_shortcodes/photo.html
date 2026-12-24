@@ -1,0 +1,1 @@
+{{ with site.Params.photo }}<img class="photo" src="{{ printf "images/site/%s" . | relURL }}" alt="{{ T "photo" }}">{{ end }}

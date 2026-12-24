@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="{{ .Site.Language.Locale }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ if .IsHome }}{{ .Site.Title }} · Universitas Gadjah Mada{{ else }}{{ .Title }} · {{ .Site.Title }}{{ end }}</title>
+<meta name="description" content="{{ or .Description .Site.Params.description }}">
+<meta property="og:title" content="{{ .Title }}">
+<meta property="og:description" content="{{ or .Description .Site.Params.description }}">
+<meta property="og:type" content="{{ if eq .Section "posts" }}article{{ else }}website{{ end }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ "images/site/header-balairung.jpg" | absURL }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{ if .IsTranslated }}{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
+{{ end }}{{ end }}<link rel="icon" href="{{ "images/site/favicon-AA.png" | relURL }}">
+{{ $css := resources.Get "main.css" | resources.ExecuteAsTemplate "main.css" . | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}">
+{{ $js := resources.Get "main.js" | minify | fingerprint }}<script defer src="{{ $js.RelPermalink }}"></script>
+</head>
+<body>
+<a class="skip" href="#isi">{{ T "skip" }}</a>
+{{ partial "header.html" . }}
+<main id="isi">{{ block "main" . }}{{ end }}</main>
+<footer class="foot"><div class="wrap cols">
+<div><p class="fname">Alexander Agung</p><p>{{ .Site.Params.footer }}</p></div>
+<div><h2>{{ T "address" }}</h2><p>Jalan Grafika 2, Yogyakarta 55281<br><a href="mailto:a_agung@ugm.ac.id">a_agung@ugm.ac.id</a></p></div>
+<div><h2>{{ T "profiles" }}</h2><ul>{{ range hugo.Data.profil }}<li><a href="{{ .url }}">{{ .name }}</a></li>{{ end }}</ul></div>
+</div><div class="wrap copy">© {{ now.Year }} Alexander Agung</div></footer>
+</body>
+</html>

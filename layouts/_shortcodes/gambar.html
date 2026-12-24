@@ -1,0 +1,1 @@
+<figure><img src="{{ strings.TrimPrefix "/" (.Get "src") | relURL }}" alt="{{ .Get "alt" }}" loading="lazy">{{ with trim .Inner "\n " }}<figcaption>{{ . | $.Page.RenderString }}</figcaption>{{ end }}</figure>

@@ -1,0 +1,1 @@
+{{ with index site.Params.cv site.Language.Name }}<p class="btns"><a href="{{ printf "dokumen/%s" . | relURL }}">{{ T "cv" }}</a></p>{{ end }}

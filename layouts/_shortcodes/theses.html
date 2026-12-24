@@ -1,0 +1,5 @@
+{{ $rows := after 1 (resources.Get "data/bimbingan.csv" | transform.Unmarshal) }}{{ $cat := cond (eq site.Language.Name "id") 0 1 }}
+<div class="tbl" data-shown="{{ T "shown" }}">{{ partial "filter.html" (dict "rows" $rows "cat" $cat "catLabel" "level") }}
+<table><thead><tr><th>{{ T "year" }}</th><th>{{ T "title" }}</th><th>{{ T "level" }}</th></tr></thead><tbody>
+{{ range $rows }}<tr data-cat="{{ index . $cat }}" data-year="{{ index . 2 }}"><td>{{ index . 2 }}</td><td><b>{{ index . 4 }}</b><br>{{ index . 3 }}{{ if eq (index . 6) "berjalan" }} <em class="meta">({{ T "ongoing" }})</em>{{ end }}{{ with index . 5 }}<br><span class="meta">{{ T "cosup" }}: {{ . }}</span>{{ end }}</td><td>{{ index . $cat }}</td></tr>
+{{ end }}</tbody></table></div>

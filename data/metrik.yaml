@@ -1,0 +1,10 @@
+# Perbarui angka di sini; halaman Inggris dan Indonesia ikut berubah.
+per_scholar: {en: December 2026, id: Desember 2026}
+per_lain: {en: September 2026, id: September 2026}   # Scopus dan SINTA
+scholar_h: 9
+scholar_sitasi: 300
+scholar_artikel: 116
+scopus_h: 8
+scopus_artikel: 41
+scopus_sitasi: 126
+sinta: 1056

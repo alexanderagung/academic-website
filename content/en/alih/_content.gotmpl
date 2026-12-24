@@ -1,0 +1,4 @@
+{{/* Membuat halaman pengalihan dari alamat WordPress lama, menurut assets/data/alamat-lama.csv */}}
+{{ range $i, $r := after 1 (resources.Get "data/alamat-lama.csv" | transform.Unmarshal) }}
+{{ $.AddPage (dict "path" (printf "a%d" $i) "title" "Redirect" "url" (index $r 0) "layout" "alih" "params" (dict "tujuan" (index $r 1)) "sitemap" (dict "disable" true)) }}
+{{ end }}

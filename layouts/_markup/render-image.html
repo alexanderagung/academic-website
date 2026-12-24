@@ -1,0 +1,3 @@
+{{- $u := .Destination -}}{{- if hasPrefix $u "/" -}}{{- $u = strings.TrimPrefix "/" $u | relURL -}}{{- end -}}
+<img src="{{ $u | safeURL }}" alt="{{ .PlainText }}" loading="lazy">
+{{- /**/ -}}

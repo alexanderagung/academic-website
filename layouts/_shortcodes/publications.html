@@ -1,0 +1,5 @@
+{{ $rows := after 1 (resources.Get "data/publikasi.csv" | transform.Unmarshal) }}{{ $cat := cond (eq site.Language.Name "id") 0 1 }}
+<div class="tbl" data-shown="{{ T "shown" }}">{{ partial "filter.html" (dict "rows" $rows "cat" $cat "catLabel" "category") }}
+<table><thead><tr><th>{{ T "year" }}</th><th>{{ T "publication" }}</th><th>{{ T "category" }}</th></tr></thead><tbody>
+{{ range $rows }}<tr data-cat="{{ index . $cat }}" data-year="{{ index . 2 }}"><td>{{ index . 2 }}</td><td>{{ $t := index . 4 }}{{ with index . 7 }}<a href="{{ . }}">{{ $t }}</a>{{ else }}<b>{{ $t }}</b>{{ end }}{{ with index . 5 }}{{ if ne . $t }}<br><i>{{ . }}</i>{{ end }}{{ end }}<br>{{ index . 3 }}<br><span class="meta">{{ index . 6 }}</span></td><td>{{ index . $cat }}</td></tr>
+{{ end }}</tbody></table></div>

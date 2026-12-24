@@ -1,0 +1,57 @@
+baseURL: https://www.ilmunuklir.id/
+title: Alexander Agung
+defaultContentLanguage: en
+defaultContentLanguageInSubdir: false
+disableKinds: [taxonomy, term, rss]
+enableRobotsTXT: true
+languages:
+  en:
+    locale: en
+    label: English
+    weight: 1
+    contentDir: content/en
+    params:
+      description: Reactor physics, computational thermal-hydraulics and nuclear safety at Universitas Gadjah Mada.
+      footer: Department of Nuclear Engineering and Engineering Physics, Universitas Gadjah Mada
+    menus:
+      main:
+        - {name: About, pageRef: /about, weight: 1}
+        - {name: Research, pageRef: /research, weight: 2}
+        - {name: Publications, pageRef: /publications, weight: 3}
+        - {name: Teaching, pageRef: /teaching, weight: 4}
+        - {name: Supervision, pageRef: /supervision, weight: 5}
+        - {name: Engagement, pageRef: /engagement, weight: 6}
+        - {name: Articles, pageRef: /posts, weight: 7}
+        - {name: Contact, pageRef: /contact, weight: 8}
+  id:
+    locale: id
+    label: Bahasa Indonesia
+    weight: 2
+    contentDir: content/id
+    params:
+      description: Fisika reaktor, termohidrolika komputasional, dan keselamatan nuklir di Universitas Gadjah Mada.
+      footer: Departemen Teknik Nuklir dan Teknik Fisika, Universitas Gadjah Mada
+    menus:
+      main:
+        - {name: Profil, pageRef: /about, weight: 1}
+        - {name: Penelitian, pageRef: /research, weight: 2}
+        - {name: Publikasi, pageRef: /publications, weight: 3}
+        - {name: Pengajaran, pageRef: /teaching, weight: 4}
+        - {name: Bimbingan, pageRef: /supervision, weight: 5}
+        - {name: Kegiatan, pageRef: /engagement, weight: 6}
+        - {name: Artikel, pageRef: /posts, weight: 7}
+        - {name: Kontak, pageRef: /contact, weight: 8}
+params:
+  # Isi dengan nama berkas di static/images/site/, mis. foto.jpg
+  photo: alexander-agung.jpg
+  # Isi dengan nama berkas di static/dokumen/, mis. cv-en.pdf
+  cv: {en: cv-alexander-agung-en.pdf, id: cv-alexander-agung-id.pdf}
+markup:
+  goldmark:
+    renderer: {hardWraps: true, unsafe: true}
+    extensions:
+      passthrough:
+        enable: true
+        delimiters:
+          block: [['$$', '$$']]
+          inline: [['\(', '\)']]

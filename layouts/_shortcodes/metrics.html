@@ -1,0 +1,3 @@
+{{ $m := hugo.Data.metrik }}<dl class="stats">
+{{ range slice (slice "scholar_h" "hindex") (slice "scholar_sitasi" "scholar") (slice "scopus_artikel" "scopus") (slice "sinta" "sinta") }}<div><dt>{{ T (index . 1) }}</dt><dd>{{ lang.FormatNumber 0 (index $m (index . 0)) }}</dd></div>{{ end }}</dl>
+{{ if eq site.Language.Name "id" }}<p class="meta">Google Scholar per {{ $m.per_scholar.id }}: {{ $m.scholar_artikel }} artikel. Scopus dan SINTA per {{ $m.per_lain.id }}; Scopus: h-index {{ $m.scopus_h }}, {{ $m.scopus_sitasi }} sitasi.</p>{{ else }}<p class="meta">Google Scholar as of {{ $m.per_scholar.en }}: {{ $m.scholar_artikel }} items. Scopus and SINTA as of {{ $m.per_lain.en }}; Scopus: h-index {{ $m.scopus_h }}, {{ $m.scopus_sitasi }} citations.</p>{{ end }}

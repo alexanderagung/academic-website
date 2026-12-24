@@ -1,0 +1,7 @@
+{{ $c := newScratch }}{{ $y := slice }}{{ $cats := slice }}
+{{ range .rows }}{{ $cats = $cats | append (index . $.cat) }}{{ $y = $y | append (index . 2) }}{{ end }}
+<form class="filter" hidden onsubmit="return false">
+<input type="search" aria-label="{{ T "search" }}" placeholder="{{ T "search" }}">
+<select data-k="cat" aria-label="{{ T .catLabel }}"><option value="">{{ T "all" }}</option>{{ range $k := uniq $cats }}{{ $n := 0 }}{{ range $cats }}{{ if eq . $k }}{{ $n = add $n 1 }}{{ end }}{{ end }}<option value="{{ $k }}">{{ $k }} ({{ $n }})</option>{{ end }}</select>
+<select data-k="year" aria-label="{{ T "year" }}"><option value="">{{ T "allyears" }}</option>{{ range sort (uniq $y) "value" "desc" }}<option>{{ . }}</option>{{ end }}</select>
+<output aria-live="polite"></output></form>
