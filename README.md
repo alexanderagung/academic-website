@@ -13,7 +13,7 @@ Situs akademik Alexander Agung, dibuat dengan [Hugo](https://gohugo.io).
 | Daftar bimbingan | `assets/data/bimbingan.csv` (satu baris per mahasiswa) |
 | h-index, sitasi, skor SINTA | `data/metrik.yaml` |
 | Tautan profil | `data/profil.yaml` |
-| Media sosial | `data/sosmed.yaml` |
+| Ikon profil dan media sosial | `data/sosmed.yaml` |
 | Artikel | `content/id/posts/*.md` |
 | Pengalihan alamat WordPress lama | `assets/data/alamat-lama.csv` |
 | Menu, foto profil, CV | `hugo.yaml` |

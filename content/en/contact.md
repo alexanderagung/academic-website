@@ -12,7 +12,7 @@ Office phone: +62 274 580882
 
 [Open in Google Maps →](https://www.google.com/maps/search/?api=1&query=Departemen+Teknik+Nuklir+dan+Teknik+Fisika+UGM)
 
-## Social media
+## Profiles and social media
 
 {{< sosmed >}}
 

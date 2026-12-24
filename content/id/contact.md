@@ -13,7 +13,7 @@ Telepon kantor: +62 274 580882
 
 [Buka di Google Maps →](https://www.google.com/maps/search/?api=1&query=Departemen+Teknik+Nuklir+dan+Teknik+Fisika+UGM)
 
-## Media sosial
+## Profil dan media sosial
 
 {{< sosmed >}}
 

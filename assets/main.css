@@ -69,7 +69,7 @@ details[open]{padding-bottom:1.4rem}details>p,details>ul{max-width:46rem}details
 .foot{background:var(--deep);color:#c9d1df;font-size:.92rem;border-top:1px solid var(--gold);padding:3.75rem 0 1.75rem}
 .cols{display:grid;grid-template-columns:1.7fr 1fr 1fr;gap:3rem}.foot p{margin:0;max-width:24rem}.foot .fname{font:400 1.7rem/1.2 var(--serif);color:#fff;margin-bottom:.8rem}
 .foot h2{font:400 1.13rem/1.4 var(--serif);color:#e0cd86;margin:.25rem 0 .6rem}.foot a{color:#e6eaf2;text-decoration:none}.foot a:hover{text-decoration:underline 1px var(--gold)}.foot ul{list-style:none;margin:0;padding:0;columns:2}
-.foot .ikon{display:flex;gap:.6rem;margin:1.1rem 0 0 -.6rem}.ikon a{display:flex;padding:.6rem}.foot .ikon a:hover{color:#e0cd86}
+.foot .ikon{display:flex;flex-wrap:wrap;gap:.6rem;margin:1.1rem 0 0 -.6rem}.ikon a{display:flex;padding:.6rem}.foot .ikon a:hover{color:#e0cd86}
 .sosmed a{display:inline-flex;align-items:center;gap:.6rem}
 .copy{margin-top:3rem;font-size:.875rem;color:#a3aec2}
 @media(max-width:50rem){.home .now{float:none;width:auto;margin:0 0 2.5rem}.cols{grid-template-columns:1fr;gap:2rem}}
