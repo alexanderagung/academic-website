@@ -1,0 +1,3 @@
+# Nama ikon mengikuti layouts/_partials/ikon.html
+- {name: LinkedIn, ikon: linkedin, akun: alexagung, url: "https://www.linkedin.com/in/alexagung/"}
+- {name: Instagram, ikon: instagram, akun: "@alexander_agung_tn", url: "https://www.instagram.com/alexander_agung_tn/"}
