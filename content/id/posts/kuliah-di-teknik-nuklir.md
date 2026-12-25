@@ -4,6 +4,7 @@ date: "2026-12-25T00:00:00+07:00"
 group: "umum"
 description: "Isi kuliah di Teknik Nuklir dari tahun pertama sampai lulus, dua peminatannya, praktikum dan kerja praktiknya, dan ke mana saja para alumninya bekerja."
 url: "/posts/kuliah-di-teknik-nuklir/"
+image: "images/commons/cherenkov-reed.jpg"
 ---
 
 Apa yang terlintas di pikiran Anda ketika mendengar ada jurusan yang bernama Teknik Nuklir? Belajar membuat bom? Setiap hari kena radiasi? Lalu setelah lulus mau bekerja di mana, PLTN saja Indonesia belum punya?
