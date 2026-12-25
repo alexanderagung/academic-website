@@ -87,4 +87,4 @@ Catatan: BAPETEN telah menyusun rancangan peraturan baru tentang keselamatan rad
 
 ---
 
-*Ditulis 2012, diperbarui Desember 2026, dan diterbitkan pertama kali di ilmunuklir.id pada 2026.*
+*Ditulis 2012, diperbarui Desember 2026.*
