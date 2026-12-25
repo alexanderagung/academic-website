@@ -1,5 +1,6 @@
 {{ define "main" }}
 <div class="head"><div class="wrap narrow"><p class="meta">{{ T .Params.group }} · {{ or .Params.shownDate (time.Format ":date_long" .Date) }}{{ with .Params.updated }} · {{ T "updated" }} {{ . }}{{ end }}</p><h1>{{ .Title }}</h1></div></div>
 <article class="wrap narrow prose">{{ .Content }}
+{{ partial "bagikan.html" . }}
 <p><a href="{{ .CurrentSection.RelPermalink }}">← {{ T "back" }}</a></p></article>
 {{ end }}

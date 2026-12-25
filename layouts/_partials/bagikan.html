@@ -1,0 +1,12 @@
+{{- /* Tautan berbagi biasa, tanpa skrip atau pelacak pihak ketiga */ -}}
+{{- $u := .Permalink -}}
+{{- $enc := partialCached "enkode.html" $u $u -}}{{- $t := partialCached "enkode.html" .Title .Title -}}
+{{- $s := slice
+  (dict "n" "WhatsApp" "i" "whatsapp" "h" (printf "https://wa.me/?text=%s%%20%s" $t $enc))
+  (dict "n" "Facebook" "i" "facebook" "h" (printf "https://www.facebook.com/sharer/sharer.php?u=%s" $enc))
+  (dict "n" "LinkedIn" "i" "linkedin" "h" (printf "https://www.linkedin.com/sharing/share-offsite/?url=%s" $enc))
+  (dict "n" "X" "i" "x" "h" (printf "https://twitter.com/intent/tweet?text=%s&url=%s" $t $enc))
+  (dict "n" "Email" "i" "email" "h" (printf "mailto:?subject=%s&body=%s" $t $enc)) -}}
+<section class="bagikan" aria-labelledby="bagikan"><h2 id="bagikan">{{ T "share" }}</h2>
+<div>{{ range $s }}<a href="{{ .h | safeURL }}"{{ if ne .i "email" }} target="_blank" rel="noopener"{{ end }} aria-label="{{ T "sharevia" }} {{ .n }}" title="{{ .n }}">{{ partial "ikon.html" .i }}</a>{{ end }}
+<button type="button" hidden data-url="{{ $u }}" data-ok="{{ T "copied" }}">{{ partial "ikon.html" "tautan" }}<span aria-live="polite">{{ T "copylink" }}</span></button></div></section>

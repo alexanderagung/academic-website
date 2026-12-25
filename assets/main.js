@@ -8,3 +8,8 @@ document.querySelectorAll('.tbl').forEach(t=>{
     o.textContent=`${k} / ${rows.length} ${t.dataset.shown}`};
   f.hidden=false;f.addEventListener('input',run);run();
 });
+document.querySelectorAll('.bagikan button').forEach(b=>{
+  if(!navigator.clipboard)return;
+  const s=b.querySelector('span'),t=s.textContent;b.hidden=false;
+  b.addEventListener('click',()=>navigator.clipboard.writeText(b.dataset.url).then(()=>{s.textContent=b.dataset.ok;setTimeout(()=>{s.textContent=t},2500)},()=>{}));
+});
