@@ -8,6 +8,8 @@ url: "/posts/kuliah-di-teknik-nuklir/"
 
 Apa yang terlintas di pikiran Anda ketika mendengar ada jurusan yang bernama Teknik Nuklir? Belajar membuat bom? Setiap hari kena radiasi? Lalu setelah lulus mau bekerja di mana, PLTN saja Indonesia belum punya?
 
+{{< gambar src="/images/commons/cherenkov-reed.jpg" alt="Teras reaktor riset di dasar kolam air yang memancarkan cahaya biru" >}}Teras reaktor riset yang memancarkan cahaya biru, disebut radiasi Cherenkov. Reaktor pada foto ini ada di Reed College, Amerika Serikat. Reaktor Kartini di Yogyakarta juga bertipe sama, yaitu TRIGA. Foto: [U.S. NRC](https://commons.wikimedia.org/wiki/File:Cerenkov_Effect.jpg), domain publik{{< /gambar >}}
+
 Pertanyaan-pertanyaan tersebut wajar. Mari kita jawab satu per satu. Contohnya saya ambil dari Program Studi Sarjana Teknik Nuklir UGM, tempat saya mengajar.
 
 ## Apakah belajar membuat bom?
@@ -31,6 +33,8 @@ Mulai tahun akademik 2026/2027 yang berlaku adalah Kurikulum 2026. Untuk lulus, 
 | Pilihan bebas | 16 | Metode Monte Carlo, Teknik Uji Tak Merusak, atau mata kuliah dari program studi lain |
 
 Selain mata kuliah pengantar tadi, mata kuliah yang "berbau" nuklir baru muncul di tahun kedua, setelah dasar-dasarnya cukup. Mari kita lihat urutannya dari tahun ke tahun.
+
+{{< gambar src="/images/diagram/perjalanan-kuliah.svg" alt="Peta perjalanan kuliah. Tahun pertama: bekal dasar. Tahun kedua: ilmu teknik dan ilmu nuklir. Tahun ketiga: memilih peminatan Teknologi Energi Nuklir dengan praktikum di Reaktor Kartini, atau Fisika Medis dengan praktikum di RSUP Dr. Sardjito. Semester 6: kerja praktik dan KKN. Tahun keempat: merancang sistem nuklir dan menulis skripsi. Lulus dengan 144 SKS." >}}Perjalanan kuliah di Teknik Nuklir, dari lulus SMA sampai menjadi sarjana{{< /gambar >}}
 
 **Tahun pertama: matematika, sains dan komputer**
 Isinya banyak yang merupakan kelanjutan dari pelajaran di SMA, yaitu aljabar, kalkulus, fisika, kimia dan biologi. Setelah itu mahasiswa mulai belajar persamaan diferensial, rangkaian listrik, metode numerik dan pemrograman komputer. Di Fisika B kita berkenalan dengan teori relativitas khusus dan mekanika kuantum. Bekal ini diperlukan untuk memahami apa yang terjadi di dalam atom.
@@ -65,6 +69,8 @@ Dimulai dari yang dasar, yaitu praktikum kimia dan fisika di Fakultas MIPA, lalu
 
 Di Praktikum Deteksi dan Pengukuran Radiasi, mahasiswa memakai detektor Geiger-Muller dan detektor sintilasi. Salah satu percobaannya adalah mengukur tinggi permukaan cairan dengan memanfaatkan radiasi. Cara seperti ini juga dipakai di industri, terutama kalau isi tangkinya tidak bisa dilihat langsung. Di Praktikum Radiokimia, mahasiswa belajar menyiapkan sampel radioaktif, mengukur aktivitasnya, dan mengenal teknik perunut.
 
+{{< gambar src="/images/foto/lab-teknologi-energi-nuklir.jpg" alt="Ruang laboratorium dengan osiloskop dan deretan alat pencacah radiasi di atas meja" >}}Laboratorium Teknologi Energi Nuklir di departemen. Foto: [DTNTF FT UGM](https://tf.ugm.ac.id/laboratorium-v2/){{< /gambar >}}
+
 **Praktikum di Reaktor Kartini**
 Praktikum ini untuk peminatan Teknologi Energi Nuklir. Tempatnya di reaktor riset milik BRIN di kawasan Babarsari, Yogyakarta. Ya, di reaktor yang sesungguhnya. Mahasiswa mengenal cara reaktor dioperasikan, mengukur massa kritis, mengalibrasi batang kendali, mengukur fluks neutron, dan mengamati pengaruh suhu bahan bakar terhadap reaktivitas.
 
@@ -90,19 +96,7 @@ Nah, ini pertanyaan yang paling sering membuat calon mahasiswa (dan orang tuanya
 
 Untuk lulusan tahun 2020–2025 ada datanya. Penelusuran (*tracer study*) dilakukan terhadap 312 alumni, dan 146 orang di antaranya memberikan jawaban. Hasilnya adalah sebagai berikut [1].
 
-| Bidang pekerjaan | Persentase |
-|---|---|
-| Industri manufaktur | 25% |
-| Industri jasa dan konsultan | 23% |
-| Teknologi informasi | 16% |
-| Pendidikan | 9% |
-| Institusi pemerintah | 8% |
-| Fisikawan medis | 5% |
-| Industri alat medis | 5% |
-| Industri energi | 5% |
-| Industri nuklir | 2% |
-| Penelitian nuklir | 1% |
-| Melanjutkan studi | 1% |
+{{< gambar src="/images/diagram/bidang-kerja-alumni.svg" alt="Grafik batang bidang pekerjaan lulusan: industri manufaktur 25%, industri jasa dan konsultan 23%, teknologi informasi 16%, pendidikan 9%, institusi pemerintah 8%, fisikawan medis 5%, industri alat medis 5%, industri energi 5%, industri nuklir 2%, penelitian nuklir 1%, melanjutkan studi 1%." >}}Bidang pekerjaan lulusan tahun 2020–2025, menurut jawaban 146 alumni{{< /gambar >}}
 
 Tampak bahwa lulusan Teknik Nuklir bekerja di bidang yang beragam. Sekitar 64% berada di manufaktur, jasa dan konsultan, serta teknologi informasi. Artinya, bekal keteknikan yang dipelajari sejak tahun pertama tadi memang terpakai di banyak tempat. Sekitar 10% lainnya berkarier di bidang kesehatan, baik itu sebagai fisikawan medis maupun di industri alat medis.
 
@@ -126,6 +120,8 @@ Radiasi dipakai untuk memeriksa sambungan las, mengukur ketebalan dan ketinggian
 
 **5. Bekerja di luar negeri**
 Alumni juga ada yang berkarya di Amerika Serikat, Eropa dan Jepang. Berikut ini beberapa di antaranya.
+
+{{< gambar src="/images/diagram/alumni-luar-negeri.svg" alt="Peta dunia dengan garis dari Yogyakarta ke Amerika Serikat, Denmark, Jerman, Perancis dan Jepang, disertai nama lembaga tempat alumni bekerja" >}}Dari Yogyakarta ke berbagai negara. Titik pada peta menunjukkan negaranya, bukan kotanya. Data peta: [Natural Earth](https://www.naturalearthdata.com/){{< /gambar >}}
 
 - [Donny Hartanto](https://www.ornl.gov/staff/donny-hartanto/) bekerja di Oak Ridge National Laboratory, Amerika Serikat, sebagai analis reaktor maju.
 - [M. Rizki Oktavian](https://orcid.org/0000-0003-2814-1991) bekerja di Blue Wave AI Labs, Amerika Serikat, dan mengembangkan kecerdasan buatan untuk reaktor nuklir.
