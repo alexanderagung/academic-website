@@ -30,7 +30,7 @@ Mudah-mudahan bisa menjawab rasa penasaran mengenai mengapa ada dua standar dosi
 Ada dua hal lagi yang ingin saya tekankan:
 
 1. Batas dosis untuk pekerja radiasi adalah 20 mSv per tahun (rata-rata 5 tahun) dan paling tinggi 50 mSv dalam satu tahun, akan tetapi dalam kenyataannya nilai ini jarang tercapai, dan umumnya jauh lebih rendah dari itu. Pemberian batas tersebut tentunya bertujuan untuk melindungi para pekerja. Sebagai gambaran, rata-rata dosis terukur per pekerja di fasilitas yang diawasi US NRC, termasuk PLTN di Amerika Serikat, pada tahun 2009 adalah sekitar 1,8 mSv (0,18 rem) [6].
-2. Batas maksimum untuk publik adalah 1 mSv per tahun. Nilai ini jauh lebih rendah daripada batas dosis minimum yang dapat menimbulkan efek bagi kesehatan. Nilai batas untuk publik ini memang dibuat sangat rendah dengan tujuan semata-mata untuk melindungi publik. Akan tetapi sering kali nilai rendah ini disalahtafsirkan. Sering kali orang berpendapat jika nilai batas maksimum sebesar 1 mSv per tahun ini dilewati, jelas langsung akan membahayakan kesehatan. Kenyataannya tidak demikian. Toh kalaupun naiknya sampai 20 kali alias sebesar 20 mSv per tahun (sama seperti batas untuk pekerja radiasi) atau bahkan 50 kali, nilainya masih jauh di bawah ambang efek deterministik, sedangkan kenaikan risiko kankernya, kalau ada, kecil dan sulit diamati. Nilai batas untuk publik memang sangat kecil.
+2. Batas maksimum untuk publik adalah 1 mSv per tahun. Nilai ini jauh lebih rendah daripada batas dosis minimum yang dapat menimbulkan efek bagi kesehatan. Nilai batas untuk publik ini memang dibuat sangat rendah dengan tujuan semata-mata untuk melindungi publik. Akan tetapi sering kali nilai rendah ini disalahtafsirkan. Sering kali orang berpendapat jika nilai batas maksimum sebesar 1 mSv per tahun ini dilewati, jelas langsung akan membahayakan kesehatan. Kenyataannya tidak demikian. Toh kalaupun naiknya sampai 20 kali alias sebesar 20 mSv per tahun (sama seperti batas untuk pekerja radiasi) atau bahkan 50 kali, nilainya masih jauh di bawah ambang efek deterministik, sedangkan kenaikan risiko kankernya kecil, dan baru terlihat pada studi dengan jumlah pekerja yang sangat besar [11]. Nilai batas untuk publik memang sangat kecil.
 
 Setelah kecelakaan Fukushima tahun 2011, tampaknya para ahli mulai memperdebatkan kembali efek dosis radiasi tingkat rendah. Apakah memang ada efek *radiation hormesis* atau *radiation homeostatis*? Juga mengenai justifikasi apakah pendekatan ALARA (As Low As Reasonably Achievable) masih relevan, ataukah perlu diganti dengan AHARS (As High As Relatively Safe). Tapi itu tampaknya untuk tulisan lain kali saja ya...
 
@@ -82,6 +82,8 @@ Catatan: BAPETEN telah menyusun rancangan peraturan baru tentang keselamatan rad
 [9] [Peraturan Pemerintah Nomor 45 Tahun 2023 tentang Keselamatan Radiasi Pengion dan Keamanan Zat Radioaktif](https://peraturan.bpk.go.id/Details/265188/pp-no-45-tahun-2023)
 
 [10] UNSCEAR, *Evaluation of Public Exposure to Ionizing Radiation*, 2026. Ringkasan: [siaran pers PBB, Februari 2026](https://unis.unvienna.org/unis/en/pressrels/2026/unisous453.html)
+
+[11] [Richardson, D. B., dkk., "Cancer mortality after low dose exposure to ionising radiation in workers in France, the United Kingdom, and the United States (INWORKS): cohort study", *BMJ*, Vol. 382, e074520, 2023](https://doi.org/10.1136/bmj-2022-074520)
 
 ---
 
