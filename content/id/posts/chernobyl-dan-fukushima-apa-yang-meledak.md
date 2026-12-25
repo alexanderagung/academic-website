@@ -3,6 +3,7 @@ title: "Chernobyl dan Fukushima: apa yang sebenarnya meledak?"
 date: "2026-12-25T00:00:00+07:00"
 group: "reak"
 description: "Ledakan uap di Chernobyl dan ledakan hidrogen di Fukushima: dari mana asalnya, dan apa bedanya dengan bom atom."
+image: "images/pratinjau/chernobyl-dan-fukushima-apa-yang-meledak.jpg"
 url: "/posts/chernobyl-dan-fukushima-apa-yang-meledak/"
 ---
 

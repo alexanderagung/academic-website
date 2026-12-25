@@ -4,6 +4,7 @@ date: "2018-03-14"
 updated: "Desember 2026"
 group: "reak"
 description: "Perbedaan mendasar yang membuat PLTN tidak bisa meledak seperti bom atom."
+image: "images/pratinjau/pltn-meledak-seperti-bom.jpg"
 url: "/posts/pltn-meledak-seperti-bom/"
 ---
 

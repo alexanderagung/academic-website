@@ -4,6 +4,7 @@ date: "2014-03-24"
 updated: "Desember 2026"
 group: "dasar"
 description: "Kestabilan inti atom dan alasan sebagian materi memancarkan radiasi secara alami."
+image: "images/pratinjau/mengapa-materi-bisa-mengeluarkan-radiasi.jpg"
 url: "/posts/mengapa-materi-bisa-mengeluarkan-radiasi/"
 ---
 

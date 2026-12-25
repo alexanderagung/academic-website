@@ -4,6 +4,7 @@ date: "2018-03-14"
 updated: "Desember 2026"
 group: "rad"
 description: "Polonium-210 di dalam asap rokok."
+image: "images/pratinjau/takut-kena-radiasi-ya-jangan-merokok.jpg"
 url: "/posts/takut-kena-radiasi-ya-jangan-merokok/"
 ---
 

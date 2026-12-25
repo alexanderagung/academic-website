@@ -4,6 +4,7 @@ date: "2018-03-12"
 updated: "Desember 2026"
 group: "hist"
 description: "Referendum energi nuklir Swedia tahun 1980, tiga opsinya, dan perkembangan sesudahnya."
+image: "images/pratinjau/referendum-swedia.jpg"
 url: "/posts/referendum-swedia/"
 ---
 

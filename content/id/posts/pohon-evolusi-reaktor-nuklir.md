@@ -4,6 +4,7 @@ date: "2012-02-22"
 updated: "Desember 2026"
 group: "reak"
 description: "Bagaimana jenis-jenis reaktor nuklir berkembang sejak 1942."
+image: "images/pratinjau/pohon-evolusi-reaktor-nuklir.jpg"
 url: "/posts/pohon-evolusi-reaktor-nuklir/"
 ---
 

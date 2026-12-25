@@ -3,6 +3,7 @@ title: "Sekilas tentang cara kerja PLTN"
 date: "2012-03-15"
 group: "reak"
 description: "Persamaan dan perbedaan PLTU dan PLTN, serta cara kerja reaktor air tekan dan air didih."
+image: "images/pratinjau/sekilas-tentang-cara-kerja-pltn.jpg"
 url: "/posts/sekilas-tentang-cara-kerja-pltn/"
 ---
 

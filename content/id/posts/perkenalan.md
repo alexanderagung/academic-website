@@ -3,6 +3,7 @@ title: "Perkenalan"
 date: "2011-12-23"
 group: "umum"
 description: "Tulisan pembuka blog: apa sebenarnya nuklir itu, dan mengapa blog ini dibuat."
+image: "images/pratinjau/perkenalan.jpg"
 url: "/posts/perkenalan/"
 ---
 

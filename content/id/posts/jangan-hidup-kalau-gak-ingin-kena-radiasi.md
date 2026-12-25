@@ -4,6 +4,7 @@ date: "2018-03-14"
 updated: "Desember 2026"
 group: "rad"
 description: "Radiasi latar alami yang selalu ada di sekitar kita."
+image: "images/pratinjau/jangan-hidup-kalau-gak-ingin-kena-radiasi.jpg"
 url: "/posts/jangan-hidup-kalau-gak-ingin-kena-radiasi/"
 ---
 

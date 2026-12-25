@@ -4,6 +4,7 @@ date: "2012-03-15"
 updated: "Desember 2026"
 group: "dasar"
 description: "Tiga tabel perbandingan sumber energi, kebutuhan bahan bakar, dan karakteristiknya."
+image: "images/pratinjau/perbandingan-beberapa-sumber-energi.jpg"
 url: "/posts/perbandingan-beberapa-sumber-energi/"
 ---
 

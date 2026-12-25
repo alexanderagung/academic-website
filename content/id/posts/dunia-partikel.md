@@ -4,6 +4,7 @@ date: "2012-03-20"
 updated: "Desember 2026"
 group: "dasar"
 description: "Partikel elementer penyusun materi dan partikel pembawa gaya."
+image: "images/pratinjau/dunia-partikel.jpg"
 url: "/posts/dunia-partikel/"
 ---
 

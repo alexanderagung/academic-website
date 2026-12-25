@@ -4,6 +4,7 @@ date: "2012-03-01"
 updated: "Desember 2026"
 group: "dasar"
 description: "Perjalanan bahan bakar nuklir dari tambang uranium sampai penyimpanan lestari."
+image: "images/pratinjau/sekilas-tentang-siklus-bahan-bakar-nuklir.jpg"
 url: "/posts/sekilas-tentang-siklus-bahan-bakar-nuklir/"
 ---
 

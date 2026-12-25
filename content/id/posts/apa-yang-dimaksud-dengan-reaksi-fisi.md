@@ -3,6 +3,7 @@ title: "Apa yang dimaksud dengan reaksi fisi?"
 date: "2012-02-23"
 group: "dasar"
 description: "Pembelahan inti atom, reaksi berantai, dan cara mengendalikannya."
+image: "images/pratinjau/apa-yang-dimaksud-dengan-reaksi-fisi.jpg"
 url: "/posts/apa-yang-dimaksud-dengan-reaksi-fisi/"
 ---
 

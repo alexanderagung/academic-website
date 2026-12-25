@@ -4,6 +4,7 @@ date: "2011-12-23"
 updated: "Desember 2026"
 group: "hist"
 description: "Cerita tentang bom atom Hiroshima dan Nagasaki, sebagai titik awal untuk membandingkan bom dengan reaktor nuklir."
+image: "images/pratinjau/duuaaarrrrrr.jpg"
 url: "/posts/duuaaarrrrrr/"
 ---
 

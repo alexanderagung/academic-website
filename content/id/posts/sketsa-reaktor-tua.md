@@ -4,6 +4,7 @@ date: "2012-01-17"
 updated: "Desember 2026"
 group: "hist"
 description: "Chicago Pile-5, Calder Hall, dan Obninsk dalam foto, serta tempat melihat sketsanya."
+image: "images/pratinjau/sketsa-reaktor-tua.jpg"
 url: "/posts/sketsa-reaktor-tua/"
 ---
 

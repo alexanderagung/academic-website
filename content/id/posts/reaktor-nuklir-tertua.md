@@ -4,6 +4,7 @@ date: "2011-12-31"
 updated: "Desember 2026"
 group: "hist"
 description: "Shippingport, Calder Hall, Obninsk, atau Chicago Pile-1? Jawabannya ternyata jauh lebih tua."
+image: "images/pratinjau/reaktor-nuklir-tertua.jpg"
 url: "/posts/reaktor-nuklir-tertua/"
 ---
 

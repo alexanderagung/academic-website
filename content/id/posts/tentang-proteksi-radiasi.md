@@ -5,6 +5,7 @@ shownDate: "2012"
 updated: "Desember 2026"
 group: "rad"
 description: "Tiga prinsip proteksi radiasi dan alasan nilai batas dosis pekerja dan publik berbeda."
+image: "images/pratinjau/tentang-proteksi-radiasi.jpg"
 url: "/posts/tentang-proteksi-radiasi/"
 ---
 

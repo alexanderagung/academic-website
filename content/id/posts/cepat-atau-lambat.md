@@ -4,6 +4,7 @@ date: "2018-03-12"
 updated: "Desember 2026"
 group: "reak"
 description: "Reaktor pembiak memerlukan spektrum neutron cepat atau lambat?"
+image: "images/pratinjau/cepat-atau-lambat.jpg"
 url: "/posts/cepat-atau-lambat/"
 ---
 

@@ -20,6 +20,7 @@ Situs akademik Alexander Agung, dibuat dengan [Hugo](https://gohugo.io).
 
 - Isian CSV yang mengandung koma harus diapit tanda kutip ganda.
 - Jumlah publikasi di kartu beranda dihitung otomatis dari CSV. Jumlah bimbingan (145) di beranda dan halaman bimbingan ditulis manual; perbarui jika daftarnya bertambah.
+- Gambar pratinjau artikel saat dibagikan: simpan JPG 1200×630 di `static/images/pratinjau/`, lalu isi `image: "images/pratinjau/nama.jpg"` di bagian atas artikel. Tanpa itu dipakai foto Balairung.
 - Foto profil: simpan di `static/images/site/`, lalu isi `photo` di `hugo.yaml`.
 - CV: simpan PDF di `static/dokumen/`, lalu isi `cv` di `hugo.yaml`.
 - Rumus: tulis LaTeX di antara `$$ ... $$`, atau `\( ... \)` di dalam kalimat.
