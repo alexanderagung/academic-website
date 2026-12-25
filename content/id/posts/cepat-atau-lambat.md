@@ -82,6 +82,8 @@ Jadi bagaimana, perlu spektrum neutron cepat atau lambat???
 
 Saya biarkan ini menjadi pertanyaan terbuka. Silakan pembaca memikirkannya, atau mendiskusikannya dengan saya melalui email... :)
 
+**Jawabannya sekarang sudah ada** di tulisan [Cepat atau lambat? Ini jawabannya](/posts/jawaban-cepat-atau-lambat/).
+
 *(Untuk keperluan penulisan artikel ini, tampang lintang diproses menggunakan [Janis versi 3.3](https://www.oecd-nea.org/jcms/pl_39910/janis) dengan data pustaka JEFF-3.1. Grafik diolah menggunakan [Matlab](http://www.mathworks.com).)*
 
 ---
