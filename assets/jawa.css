@@ -2,7 +2,7 @@
 .aksara{font-family:Ngayogyan,"Noto Sans Javanese","Javanese Text","Open Sans",sans-serif;font-style:normal;font-weight:400;letter-spacing:0}
 .aksara .l{font:400 .62em "Open Sans",system-ui,sans-serif}
 .dwi>span{display:block}
-.utuh{white-space:nowrap}
+.aksara .utuh{display:inline;font-size:inherit;line-height:inherit;white-space:nowrap}
 .hero h1.dwi{line-height:1.3}.hero h1 .aksara{line-height:1.75}.hero h1 span+span{font-size:.5em;letter-spacing:0}
 .hero p.tag.aksara{font:400 clamp(1.4rem,2.4vw,1.6rem)/2.2 Ngayogyan,"Noto Sans Javanese","Javanese Text",sans-serif;max-width:44rem;text-wrap:balance}
 .hero .tag+.tag{font-size:1.1rem;max-width:44rem;margin-top:.4rem}
