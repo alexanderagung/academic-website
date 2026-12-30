@@ -1,0 +1,15 @@
+{{ with resources.Get "fonts/ngayogyan.woff2" }}@font-face{font-family:Ngayogyan;font-display:swap;src:url({{ .RelPermalink }}) format("woff2");unicode-range:U+A980-A9DF,U+200B-200D,U+25CC}{{ end }}
+.aksara{font-family:Ngayogyan,"Noto Sans Javanese","Javanese Text","Open Sans",sans-serif;font-style:normal;font-weight:400;letter-spacing:0}
+.aksara .l{font:400 .62em "Open Sans",system-ui,sans-serif}
+.dwi>span{display:block}
+.utuh{white-space:nowrap}
+.hero h1.dwi{line-height:1.3}.hero h1 .aksara{line-height:1.75}.hero h1 span+span{font-size:.5em;letter-spacing:0}
+.hero p.tag.aksara{font:400 clamp(1.4rem,2.4vw,1.6rem)/2.2 Ngayogyan,"Noto Sans Javanese","Javanese Text",sans-serif;max-width:44rem;text-wrap:balance}
+.hero .tag+.tag{font-size:1.1rem;max-width:44rem;margin-top:.4rem}
+.prose h2.dwi{line-height:1.3}.prose h2 .aksara{font-size:1.1em;line-height:2}.prose h2 span+span{font-size:.6em;letter-spacing:0;color:var(--soft)}
+.home p.aksara,.home .now+h2+p.aksara{font:400 1.7rem/2.2 Ngayogyan,"Noto Sans Javanese","Javanese Text",sans-serif;color:var(--navy);margin:0}
+.home p.aksara+p{margin:.5rem 0 2.25rem;color:var(--soft)}
+.cards .aksara{font-size:1.2rem;line-height:2.1;color:var(--navy)}.cards strong{font-size:1.15rem}
+.cards+.meta{margin-top:-2.5rem}
+.fon{margin-top:3.5rem;padding-top:1rem;border-top:1px solid var(--line)}.fon p{margin:0}.fon .nama{display:inline-block}.home .fon .aksara{font-size:.95rem;line-height:2.1;color:var(--soft)}.fon .aksara .l{font-size:.85em}.home .fon .aksara+p{margin:0}.fon .meta{font-size:.8rem}
+@media(max-width:40rem){.hero h1 .aksara{font-size:min(2.05rem,8.4vw)}.hero h1 span+span{font-size:1.4rem}.cards .aksara{font-size:1.45rem}.home p.aksara,.home .now+h2+p.aksara{font-size:1.5rem}}

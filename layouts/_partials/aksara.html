@@ -1,0 +1,5 @@
+{{- /* Menjaga konsonan mati berpangkon tetap sebaris dengan suku kata sebelumnya. ZWNJ (U+200C) harus ikut di dalam span. */ -}}
+{{- $b := `[\x{A984}-\x{A9B2}]\x{A9B3}?` -}}
+{{- $s := printf `(?:%s\x{A9C0})*%s[\x{A980}-\x{A983}\x{A9B4}-\x{A9BF}]*%s\x{A9C0}` $b $b $b -}}
+{{- $t := replaceRE (printf `(%s\x{200C})` $s) `<span class="utuh">$1</span>` . -}}
+{{- replaceRE (printf `(%s)([ <\x{A9C8}]|$)` $s) `<span class="utuh">$1</span>$2` $t | safeHTML -}}

@@ -1,0 +1,13 @@
+{{ define "main" }}
+<section class="hero"><div class="wrap">
+<h1 class="dwi"><span class="aksara" lang="jv-Java">{{ partial "aksara.html" .Params.title_aksara }}</span><span>{{ .Title }}</span></h1>
+<p class="tag aksara" lang="jv-Java">{{ partial "aksara.html" .Params.tagline_aksara }}</p>
+<p class="tag">{{ .Params.tagline }}</p>
+<p class="role">{{ .Params.role }}<br>{{ .Params.unit }}</p>
+</div></section>
+<div class="wrap prose home">
+<aside class="now">{{ with .Site.Params.photo }}<img src="{{ printf "images/site/%s" . | relURL }}" alt="{{ T "photo" }}">{{ end }}
+<h2>{{ T "now" }}</h2><ul>{{ range .Params.posts_now }}<li>{{ . }}</li>{{ end }}</ul></aside>
+{{ .Content }}
+{{ if resources.Get "fonts/ngayogyan.woff2" }}<div class="fon"><p class="aksara" lang="jv-Java">{{ partial "aksara.html" `ꦲꦏ꧀ꦱꦫ​ꦗꦮ​ꦲꦶꦁ​ꦏꦕ​ꦥꦸꦤꦶꦏ​ꦲꦁꦒꦶꦤꦏꦏꦼꦤ꧀ꦥ꦳ꦺꦴꦤ꧀ <span class="l" lang="id">nyk Ngayogyan New Italic</span> ꦲꦁꦒꦶꦠ꧀ꦠꦤ꧀ꦤꦶꦥꦸꦤ꧀‌​<span class="nama">ꦄꦥꦿꦶꦤꦸꦒꦿꦲ꧉</span>` }}</p><p class="meta">Aksara Jawa ing kaca punika angginakaken fon nyk Ngayogyan New Italic anggitanipun Apri Nugroho.<br>Kontak: <a href="mailto:aprinu@outlook.com">aprinu@outlook.com</a> · Undhuh fon: <a href="https://aksaradinusantara.com/fonta/nyk-ngayogyan.font">aksaradinusantara.com</a></p></div>{{ end }}</div>
+{{ end }}

@@ -17,7 +17,8 @@
 {{ if .IsTranslated }}{{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">
 {{ end }}{{ end }}<link rel="icon" href="{{ "images/site/favicon-AA.png" | relURL }}">
 {{ $css := resources.Get "main.css" | resources.ExecuteAsTemplate "main.css" . | minify | fingerprint }}<link rel="stylesheet" href="{{ $css.RelPermalink }}">
-{{ $js := resources.Get "main.js" | minify | fingerprint }}<script defer src="{{ $js.RelPermalink }}"></script>
+{{ if eq .Site.Language.Name "jv" }}{{ $jw := resources.Get "jawa.css" | resources.ExecuteAsTemplate "jawa.css" . | minify | fingerprint }}<link rel="stylesheet" href="{{ $jw.RelPermalink }}">
+{{ end }}{{ $js := resources.Get "main.js" | minify | fingerprint }}<script defer src="{{ $js.RelPermalink }}"></script>
 </head>
 <body>
 <a class="skip" href="#isi">{{ T "skip" }}</a>

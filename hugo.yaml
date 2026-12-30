@@ -41,6 +41,26 @@ languages:
         - {name: Kegiatan, pageRef: /engagement, weight: 6}
         - {name: Artikel, pageRef: /posts, weight: 7}
         - {name: Kontak, pageRef: /contact, weight: 8}
+  # Bahasa Jawa: hanya beranda. Menu mengarah ke halaman bahasa Indonesia.
+  jv:
+    locale: jv
+    label: ꦗꦮ
+    weight: 3
+    contentDir: content/jv
+    params:
+      labelLatin: Basa Jawa
+      description: Fisika réaktor, termohidrolika komputasional, saha keselamatan nuklir ing Universitas Gadjah Mada.
+      footer: Departemen Teknik Nuklir dan Teknik Fisika, Universitas Gadjah Mada
+    menus:
+      main:
+        - {name: Profil, url: /id/profil/, weight: 1}
+        - {name: Panalitèn, url: /id/penelitian/, weight: 2}
+        - {name: Publikasi, url: /id/publikasi/, weight: 3}
+        - {name: Piwulangan, url: /id/pengajaran/, weight: 4}
+        - {name: Bimbingan, url: /id/bimbingan/, weight: 5}
+        - {name: Kagiyatan, url: /id/kegiatan/, weight: 6}
+        - {name: Artikel, url: /id/artikel/, weight: 7}
+        - {name: Kontak, url: /id/kontak/, weight: 8}
 params:
   # Isi dengan nama berkas di static/images/site/, mis. foto.jpg
   photo: alexander-agung.jpg

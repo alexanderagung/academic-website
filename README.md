@@ -9,6 +9,7 @@ Situs akademik Alexander Agung, dibuat dengan [Hugo](https://gohugo.io).
 | Halaman bahasa Inggris | `content/en/*.md` |
 | Halaman bahasa Indonesia | `content/id/*.md` |
 | Kabar terbaru | `content/en/_index.md` dan `content/id/_index.md` |
+| Beranda bahasa Jawa | `content/jv/_index.md`; gaya di `assets/jawa.css` |
 | Daftar publikasi | `assets/data/publikasi.csv` (satu baris per publikasi) |
 | Daftar bimbingan | `assets/data/bimbingan.csv` (satu baris per mahasiswa) |
 | h-index, sitasi, skor SINTA | `data/metrik.yaml` |
@@ -31,6 +32,12 @@ Situs akademik Alexander Agung, dibuat dengan [Hugo](https://gohugo.io).
     hugo server
 
 Buka http://localhost:1313. Tekan Ctrl+C untuk berhenti.
+
+## Beranda bahasa Jawa
+
+Hanya beranda yang berbahasa Jawa krama, ditulis dalam aksara Jawa dan Latin. Untuk menyembunyikannya, tambahkan `disabled: true` pada bahasa `jv` di `hugo.yaml`.
+
+Fon `assets/fonts/ngayogyan.woff2` adalah nyk Ngayogyan New Italic 3.201 karya Apri Nugroho (https://aksaradinusantara.com/fonta/nyk-ngayogyan.font), diubah ke WOFF2 dengan tabel GSUB yang dilengkapi 6 bita di bagian akhir supaya pasangan terbentuk di peramban. Jika fon dihapus, halaman memakai fon aksara Jawa bawaan perangkat.
 
 ## Penerbitan
 
